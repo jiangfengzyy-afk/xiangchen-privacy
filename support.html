@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Country Alarm Support · 乡晨闹钟 技术支持</title>
+  <meta name="description" content="Support and FAQ for Country Alarm (乡晨闹钟) in English and Chinese.">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f6f1ea;
+      color: #2b1a10;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { padding: 18px 0 6px; border-bottom: 1px solid #e2d5c4; margin-bottom: 18px; }
+    .eyebrow { margin: 0 0 6px; color: #8a5a2e; font-size: 13px; letter-spacing: .08em; }
+    h1 { margin: 0; font-size: clamp(26px, 7vw, 36px); line-height: 1.25; letter-spacing: -.01em; }
+    h1 span { display: block; font-size: .52em; font-weight: 500; color: #8a5a2e; margin-top: 6px; letter-spacing: 0; }
+    .meta { margin: 12px 0 0; color: #6b5543; font-size: 14px; }
+    nav { margin-top: 14px; font-size: 14px; }
+    nav a { color: #8a4b12; text-decoration: none; border-bottom: 1px solid #d8b48c; }
+    section { padding-top: 16px; }
+    h2 { font-size: 22px; margin: 20px 0 10px; }
+    h3 { font-size: 17px; margin: 20px 0 6px; }
+    p, li { font-size: 16px; }
+    ul { padding-left: 1.35em; }
+    li { margin: 4px 0; }
+    strong { color: #1d1109; }
+    .card {
+      background: #fffaf3;
+      border: 1px solid #e2d5c4;
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 18px 0;
+    }
+    .card p { margin: 4px 0; }
+    .zh { border-top: 1px solid #e2d5c4; margin-top: 34px; }
+    footer { margin-top: 36px; padding-top: 16px; border-top: 1px solid #e2d5c4; color: #6b5543; font-size: 14px; }
+    a { color: #8a4b12; }
+    @media (prefers-color-scheme: dark) {
+      :root { color-scheme: dark; }
+      body { background: #1c100a; color: #f3e7d8; }
+      .eyebrow, h1 span, .meta, footer { color: #ccb59c; }
+      h1 span, nav a { color: #e8b47c; }
+      strong { color: #fff7ec; }
+      .card { background: #26160e; border-color: #3c281b; }
+      header, .zh, footer { border-color: #3c281b; }
+      nav a { border-color: #6d4a2c; }
+      a { color: #f0bd82; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Country Alarm · 乡晨闹钟</p>
+    <h1>Support <span>技术支持与常见问题</span></h1>
+    <p class="meta">Version 1.0.0 · Requires iOS 26.0 or later · Offline &amp; ad-free</p>
+    <nav aria-label="Language 语言">
+      <a href="#en">English</a> · <a href="#zh">中文</a> · <a href="https://jiangfengzyy-afk.github.io/xiangchen-privacy/">Privacy Policy / 隐私政策</a>
+    </nav>
+  </header>
+
+  <section id="en" lang="en">
+    <p>Thank you for using <strong>Country Alarm</strong>. The app plays warm, high-quality sleep sounds through the night and wakes you gently with dawn soundscapes and an optional vintage wall clock chime — completely offline, with no account, ads, or tracking.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. Why should I plug in my iPhone overnight?</h3>
+    <p>Because Country Alarm keeps high-quality audio playing quietly in the background all night to ensure a smooth transition from sleep sounds to dawn wake-up sounds, leaving the phone unplugged overnight consumes noticeable battery (typically around 25% depending on device health and volume). We recommend keeping your iPhone plugged in and locked after starting your bedtime session.</p>
+
+    <h3>2. Why does the app ask for system Alarm permission (AlarmKit)?</h3>
+    <p>Country Alarm uses Apple’s native <strong>AlarmKit</strong> (introduced in iOS 26) to schedule a local backup system alarm at your chosen wake time. If the app is force-quit, restarted, or interrupted while you sleep, the system alarm still rings on time. You can grant or revoke this permission anytime in <strong>Settings → Apps → Country Alarm</strong>.</p>
+
+    <h3>3. Why is the download size around 427 MB?</h3>
+    <p>All 16 full-length, seamless soundscapes (13 sleep tracks across Rain, Wind, and Ocean, plus 3 dawn wake-up tracks) and the vintage wall clock chime are bundled directly inside the app at high audio quality. You never need Wi-Fi, cellular data, or streaming to fall asleep or wake up.</p>
+
+    <h3>4. Will the alarm still work with the silent switch on or Focus mode enabled?</h3>
+    <p>Continuous sleep and dawn audio uses iOS media playback volume, so we recommend checking your media volume before bed. Your backup AlarmKit system alarm uses Apple’s native alarm channel, which is designed to alert you reliably even when the silent switch is on or the app has been closed.</p>
+
+    <h3>5. What is the “Deep-Night Volume” slider in Settings?</h3>
+    <p>After you start bedtime, Country Alarm gently fades the night sound down over 30 minutes to your chosen deep-night volume (down to 0.1%). Keeping a faint, nearly inaudible floor helps iOS keep the audio session alive so your morning soundscape can smoothly fade back up at wake time.</p>
+
+    <h3>6. Can I pick a fixed morning sound?</h3>
+    <p>Yes. By default, each sleep category pairs with a matching dawn soundscape (Rain → Village Morning, Wind → Quiet Town Morning, Ocean → Ocean &amp; Birds). Open <strong>Settings → Morning sound settings</strong> to preview and lock any morning sound you prefer.</p>
+
+    <h3>7. How do I turn off the vintage wall clock chime?</h3>
+    <p>Open <strong>Settings</strong> and toggle off the clock chime reminder. When enabled, a vintage wall clock strikes the hour at wake time and periodically afterward to help prevent oversleeping.</p>
+
+    <h3>8. Does the 6×6 bedtime puzzle save my progress?</h3>
+    <p>During a single bedtime session, closing the panel to adjust volume keeps your current board and score. Ending the sleep session or reopening the app starts a fresh board, while your all-time high score is saved locally on your device.</p>
+
+    <h3>9. How do I delete my data?</h3>
+    <p>Country Alarm collects zero personal data and stores preferences only on your device. Simply uninstalling the app removes all local data. Read our full <a href="https://jiangfengzyy-afk.github.io/xiangchen-privacy/">Privacy Policy</a> for details.</p>
+
+    <div class="card">
+      <h3>Contact Support</h3>
+      <p>If you run into an issue, have feedback, or want to suggest a new soundscape, please email us with your iPhone model, iOS version, and a short description:</p>
+      <p><strong>Developer:</strong> Jiang Feng (姜峰)</p>
+      <p><strong>Email:</strong> <a href="mailto:435566875@qq.com">435566875@qq.com</a></p>
+    </div>
+  </section>
+
+  <section id="zh" lang="zh-CN" class="zh">
+    <h2>常见问题（中文）</h2>
+
+    <h3>1. 为什么建议插电过夜？</h3>
+    <p>乡晨闹钟会在整晚保持后台高质量音频播放，以便从夜晚陪睡声平滑过渡到清晨叫醒声。若整晚不插电，电量会有较明显消耗（取决于电池健康度与音量）。建议点击开始陪睡后插上充电器并锁屏。</p>
+
+    <h3>2. 为什么需要系统闹钟权限（AlarmKit）？</h3>
+    <p>本应用使用苹果在 iOS 26 推出的原生 <strong>AlarmKit</strong> 框架，在设定的起床时间安排一个本地系统兜底闹钟。即使 App 被上滑关闭、重启或音频意外中断，系统闹钟仍会准时响起。您可随时在 <strong>设置 → App → Country Alarm</strong> 中管理该权限。</p>
+
+    <h3>3. 为什么安装包体积约 427 MB？</h3>
+    <p>为了保证音质与纯离线体验，全部 16 条完整长度的无缝循环音频（雨声 / 风声 / 海浪共 13 首夜晚音轨 + 3 段清晨叫醒声）以及钟摆敲击声都直接内置在 App 中。睡前和起床无需联网或等待缓冲。</p>
+
+    <h3>4. 开启静音键或专注模式后，闹钟还能响吗？</h3>
+    <p>连续的陪睡声与清晨叫醒声走系统媒体音量，睡前请确认音量合适；而 AlarmKit 系统兜底闹钟走苹果原生闹钟通道，即使开启静音键或 App 被关闭，也能按系统规则可靠响铃。</p>
+
+    <h3>5. 设置里的「深夜音量」是什么？</h3>
+    <p>开始陪睡后，夜晚声音会在 30 分钟内慢慢淡出至您设定的深夜音量（最低 0.1%）。保留极低底噪用于维持后台音频运行，确保天亮时清晨叫醒声能平稳淡入。</p>
+
+    <h3>6. 可以固定某一段清晨叫醒声吗？</h3>
+    <p>可以。默认情况下清晨叫醒声会随夜晚大类自动搭配（雨声 → 农村清晨、风声 → 小镇早晨、海浪 → 海浪鸟叫）。您也可以进入<strong>设置 → 清晨叫醒声设置</strong>试听并固定选择某一段。</p>
+
+    <h3>7. 可以关闭钟摆提醒吗？</h3>
+    <p>可以。在<strong>设置</strong>中关闭钟摆提醒开关即可。开启后，起床时刻起每隔一段时间会响起老式座钟的敲击声，防止睡回笼觉。</p>
+
+    <h3>8. 6×6 消消乐小游戏会保存进度吗？</h3>
+    <p>同一次陪睡内收起面板去调整音量，棋盘与得分会保留；结束陪睡或重新打开 App 后会开启新的一局，本机仅保留历史最高分。</p>
+
+    <h3>9. 如何删除全部本地数据？</h3>
+    <p>本应用不收集任何个人信息，所有设置仅保存在本机。直接卸载 App 即可删除全部数据。详情请查看<a href="https://jiangfengzyy-afk.github.io/xiangchen-privacy/">隐私政策</a>。</p>
+
+    <div class="card">
+      <h3>联系我们</h3>
+      <p>如遇问题、有使用建议或想推荐新音效，欢迎来信，并附上您的 iPhone 型号、iOS 系统版本与问题简述：</p>
+      <p><strong>开发者：</strong>姜峰（Jiang Feng）</p>
+      <p><strong>联系邮箱：</strong><a href="mailto:435566875@qq.com">435566875@qq.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Country Alarm · 乡晨闹钟 — Support &amp; FAQ · <a href="https://jiangfengzyy-afk.github.io/xiangchen-privacy/">Privacy Policy / 隐私政策</a></p>
+  </footer>
+</main>
+</body>
+</html>
